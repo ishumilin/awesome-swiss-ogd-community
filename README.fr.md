@@ -46,6 +46,7 @@ Une liste organisée de projets, outils et bibliothèques open-source géniaux p
 
 *   **[lgnbhl/BFS](https://github.com/lgnbhl/BFS)** (R) - Rechercher et télécharger des données de l'Office fédéral de la statistique.
 *   **[lgnbhl/I14Y](https://github.com/lgnbhl/I14Y)** (R) - Rechercher et obtenir des métadonnées de la plateforme d'interopérabilité I14Y de la Suisse.
+*   **[monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures)** (Données) - Chiffres des ménages en Suisse avec leur source officielle : primes d'assurance-maladie et économie d'impôt du pilier 3a par canton, délais de la déclaration d'impôt et de la réduction des primes dans tous les cantons, montants légaux de l'année. CSV et JSON, CC BY 4.0.
 
 ## Utilitaires & Services
 

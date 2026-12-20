@@ -46,6 +46,7 @@ Eine kuratierte Liste grossartiger Open-Source-Projekte, Tools und Bibliotheken 
 
 *   **[lgnbhl/BFS](https://github.com/lgnbhl/BFS)** (R) - Suchen und Herunterladen von Daten des Bundesamtes für Statistik.
 *   **[lgnbhl/I14Y](https://github.com/lgnbhl/I14Y)** (R) - Suchen und Abrufen von Metadaten der I14Y-Interoperabilitätsplattform der Schweiz.
+*   **[monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures)** (Daten) - Haushaltszahlen der Schweiz mit amtlicher Quelle: Krankenkassenprämien und Steuerersparnis Säule 3a nach Kanton, Fristen für Steuererklärung und Prämienverbilligung in allen Kantonen, die gesetzlichen Beträge des Jahres. CSV und JSON, CC BY 4.0.
 
 ## Dienstprogramme & Services
 
