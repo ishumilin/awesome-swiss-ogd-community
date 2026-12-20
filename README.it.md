@@ -46,6 +46,7 @@ Una lista curata di fantastici progetti, strumenti e librerie open-source per la
 
 *   **[lgnbhl/BFS](https://github.com/lgnbhl/BFS)** (R) - Cercare e scaricare dati dall'Ufficio federale di statistica.
 *   **[lgnbhl/I14Y](https://github.com/lgnbhl/I14Y)** (R) - Cercare e ottenere metadati dalla piattaforma di interoperabilità I14Y della Svizzera.
+*   **[monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures)** (Dati) - Cifre sulle economie domestiche in Svizzera con la fonte ufficiale: premi della cassa malati e risparmio fiscale del pilastro 3a per cantone, termini per la dichiarazione d'imposta e la riduzione dei premi in tutti i cantoni, importi legali dell'anno. CSV e JSON, CC BY 4.0.
 
 ## Utilità & Servizi
 

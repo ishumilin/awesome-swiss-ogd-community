@@ -46,6 +46,7 @@ A curated list of awesome open-source projects, tools, and libraries for working
 
 *   **[lgnbhl/BFS](https://github.com/lgnbhl/BFS)** (R) - Search and Download Data from the Swiss Federal Statistical Office.
 *   **[lgnbhl/I14Y](https://github.com/lgnbhl/I14Y)** (R) - Search and get metadata from the I14Y interoperability platform of Switzerland.
+*   **[monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures)** (Data) - Swiss household figures with their official sources: health insurance premiums and pillar 3a tax saving by canton, tax return and premium reduction deadlines in all cantons, and the year's legal amounts. CSV and JSON, CC BY 4.0.
 
 ## Utilities & Services
 
